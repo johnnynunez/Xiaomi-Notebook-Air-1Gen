@@ -6,7 +6,7 @@ Hi, this is Johnny, I'm an Engineering student. Life and university studies are 
 3. Donate ETH: 0x13f430523CAB662faA6924D6fbA4FdFA973A693b
 4. Please give me feedback: Open (or help with) [issues](https://github.com/johnnync13/Xiaomi-Notebook-Air-1Gen/issues) or fork and send a pull request if you find some improvements to be made!
 
-# EFI Folder for the iaomi Notebook Air 2016 13.3""
+# EFI Folder for the Xiaomi Notebook Air 2016 13.3""
 
 ### MacOS Versions Supported:
 * macOS 10.13 High Sierra
